@@ -69498,5 +69498,30 @@
     "country": "Taiwan",
     "countryCode": "TW",
     "ts": 1796137528.0947683
+  },
+  "79.182.59.199": {
+    "country": "Israel",
+    "countryCode": "IL",
+    "ts": 1796141103.3032856
+  },
+  "88.216.130.226": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "ts": 1796141103.3032882
+  },
+  "1.160.3.201": {
+    "country": "Taiwan",
+    "countryCode": "TW",
+    "ts": 1796141103.3032892
+  },
+  "13.143.133.206": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "ts": 1796141103.3032904
+  },
+  "129.159.47.229": {
+    "country": "United States",
+    "countryCode": "US",
+    "ts": 1796141103.303291
   }
 }
