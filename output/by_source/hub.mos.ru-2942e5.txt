@@ -1,2 +1,1 @@
 vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@vpn-4b16.al1.wcloud.pw:443?security=reality&sni=vpn-4b16.al1.wcloud.pw&fp=chrome&pbk=OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0&sid=dcbb245cace3e01e#%F0%9F%87%A9%F0%9F%87%AA%20Germany%201%20%7C%20%40VEXALORIAVPN
-vless://d6f86ea2-e932-1b5f-aa54-e5203d42c173@168.113.141.180:443?flow=xtls-rprx-vision&security=reality&sni=charts.larchstatic.com&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd#%F0%9F%87%B7%F0%9F%87%BA%20Russia%202%20%7C%20%40VEXALORIAVPN
