@@ -1,1 +1,2 @@
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.117:25360?flow=xtls-rprx-vision&security=reality&sni=bd09cbr.nl10.hopnode.icu&fp=firefox&pbk=pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k&sid=4a32765e4de4cfc9#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%201%20%7C%20%40VEXALORIAVPN
+vless://96544c2f-2199-4cf2-bffc-df7e0105051e@151.248.116.172:4053?security=reality&sni=dzen.ru&fp=firefox&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60&type=grpc&serviceName=sx2053&mode=gun#%F0%9F%87%B7%F0%9F%87%BA%20Russia%202%20%7C%20%40VEXALORIAVPN
