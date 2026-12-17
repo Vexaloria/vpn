@@ -38287,7 +38287,7 @@
   "31.129.42.97": {
     "country": "Russia",
     "countryCode": "RU",
-    "ts": 1794898676.5351934
+    "ts": 1797530534.8014998
   },
   "157.22.203.230": {
     "country": "Russia",
@@ -103568,5 +103568,15 @@
     "country": "Austria",
     "countryCode": "AT",
     "ts": 1797526976.4427774
+  },
+  "82.24.154.92": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "ts": 1797530534.8014975
+  },
+  "82.24.154.91": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "ts": 1797530534.8015015
   }
 }
