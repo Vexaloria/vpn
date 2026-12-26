@@ -41012,7 +41012,7 @@
   "136.234.9.9": {
     "country": "Russia",
     "countryCode": "RU",
-    "ts": 1794996167.0111668
+    "ts": 1798275692.3037124
   },
   "35.78.198.198": {
     "country": "Japan",
@@ -116518,5 +116518,60 @@
     "country": "France",
     "countryCode": "FR",
     "ts": 1798272121.8492937
+  },
+  "213.109.192.190": {
+    "country": "Italy",
+    "countryCode": "IT",
+    "ts": 1798275692.3037074
+  },
+  "130.78.30.162": {
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "ts": 1798275692.3037097
+  },
+  "79.137.199.78": {
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "ts": 1798275692.3037105
+  },
+  "158.220.84.72": {
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "ts": 1798275692.3037112
+  },
+  "45.89.108.119": {
+    "country": "Finland",
+    "countryCode": "FI",
+    "ts": 1798275692.3037117
+  },
+  "198.105.112.30": {
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "ts": 1798275692.3037138
+  },
+  "187.7.206.79": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "ts": 1798275692.303714
+  },
+  "160.202.132.159": {
+    "country": "Germany",
+    "countryCode": "DE",
+    "ts": 1798275692.3037145
+  },
+  "79.108.164.182": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "ts": 1798275692.303715
+  },
+  "206.1.102.235": {
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "ts": 1798275692.3037155
+  },
+  "46.149.75.81": {
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "ts": 1798275692.3037162
   }
 }
