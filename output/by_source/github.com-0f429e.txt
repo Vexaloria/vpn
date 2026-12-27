@@ -1,1 +1,0 @@
-hysteria2://9abokpo9pjgd30qd@130.49.188.18:443?type=hysteria&security=tls&sni=mp.velthara.ru&alpn=h3&fp=firefox&version=2#%F0%9F%87%A9%F0%9F%87%B0%20Denmark%201%20%7C%20%40VEXALORIAVPN
