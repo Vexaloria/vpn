@@ -117388,5 +117388,20 @@
     "country": "Singapore",
     "countryCode": "SG",
     "ts": 1798333357.6974225
+  },
+  "82.70.49.1": {
+    "country": "Sweden",
+    "countryCode": "SE",
+    "ts": 1798336939.8572783
+  },
+  "54.95.183.79": {
+    "country": "Japan",
+    "countryCode": "JP",
+    "ts": 1798336939.8572822
+  },
+  "149.118.41.192": {
+    "country": "Singapore",
+    "countryCode": "SG",
+    "ts": 1798336939.8572836
   }
 }
