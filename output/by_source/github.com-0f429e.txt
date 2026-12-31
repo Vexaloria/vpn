@@ -1,0 +1,1 @@
+vless://addccba8-f496-4c28-b9c3-44a48f684018@38.180.217.178:20459?encryption=none&type=grpc&mode=gun&serviceName=fa5f5b3b6a&security=reality&sni=mail.chill-and-trade.com&fp=chrome&pbk=ovRrwBvadFg0nZqeWS6Aijjw2B7ufPu60sqShRDEFnc&sid=47077ccb3d866778&spx=%2F629ba863bbe2f2e#%F0%9F%87%B5%F0%9F%87%B1%20Poland%201%20%7C%20%40VEXALORIAVPN
